@@ -214,6 +214,8 @@ This project is licensed under the MIT License.
 ## 👥 Contributors
 
 - **Aviral** - Developer
+- **Naman** - Developer
+- **Ashish** - Developer
 
 ## 📞 Support
 
